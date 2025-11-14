@@ -1,0 +1,156 @@
+/* ----------------------------
+   CODING PAGE - LIGHT GREEN THEME
+----------------------------- */
+
+.coding-section {
+  background: linear-gradient(135deg, #0a120d, #0f1b13, #0c160f, #0a0f0a);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+  animation: fadeIn 1.2s ease;
+  color: #e8ffe8;
+}
+
+.coding-container {
+  max-width: 950px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  padding: 3rem 2rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.coding-title {
+  font-size: 2.4rem;
+  text-align: center;
+  font-weight: 700;
+  color: #e8ffe8;
+}
+
+.coding-intro {
+  text-align: center;
+  margin-bottom: 2.2rem;
+  font-size: 1.05rem;
+  color: #c8ffd1;
+}
+
+/* SUBHEADINGS */
+.subheading {
+  color: #4ade80;
+  font-size: 1.35rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-left: 4px solid #4ade80;
+  padding-left: 10px;
+}
+
+/* SKILLS + PROFILES GRID */
+.skills-grid,
+.profiles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* CARDS */
+.skill-card,
+.profile-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1rem 1.4rem;
+  border-radius: 12px;
+  font-weight: 500;
+  color: #e8ffe8;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  text-align: center;
+  min-width: 140px;
+  position: relative;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+}
+
+.skill-card:hover,
+.profile-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(74, 222, 128, 0.25);
+}
+
+/* PROFILE LINKS */
+.profile-link {
+  color: #86efac;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profile-link:hover {
+  text-decoration: underline;
+}
+
+/* REMOVE BUTTON (if still present anywhere) */
+.remove-btn {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.8rem;
+  border: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+/* DEV LOGIN / ADD INPUTS (not used anymore but styled anyway) */
+.dev-login,
+.add-section {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.8rem;
+  flex-wrap: wrap;
+}
+
+.dev-login input,
+.add-section input {
+  padding: 0.65rem 1rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  width: 230px;
+}
+
+.dev-login button,
+.add-section button {
+  background: #22c55e;
+  color: #0d1b0f;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.dev-login button:hover,
+.add-section button:hover {
+  background: #16a34a;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,102 @@
+/* ------------------------------
+   LIGHT GREEN NEON FOOTER
+------------------------------ */
+
+.footer {
+    background: linear-gradient(135deg, #0f2d23, #0a382c, #0f4c3a);
+    color: #d9fce1;
+    text-align: center;
+    padding: 2.8rem 1rem 1rem;
+    position: relative;
+
+    margin-top: 0;
+
+    box-shadow: 0 -4px 25px rgba(0, 255, 170, 0.25);
+    border-top: 1px solid rgba(0, 255, 170, 0.12);
+
+    background-size: 300% 300%;
+    animation: footerShift 8s ease infinite;
+}
+
+/* Footer gradient animation */
+@keyframes footerShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.footer-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* LOGO */
+.footer-logo h2 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    color: #d9fce1;
+}
+
+.footer-logo span {
+    color: #4ade80;
+    /* Light green */
+}
+
+/* SOCIAL ICONS */
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    gap: 1.7rem;
+    margin: 1rem 0 1.2rem;
+}
+
+.footer-socials a {
+    color: #b4f5c8;
+    font-size: 1.6rem;
+    transition: all 0.35s ease;
+}
+
+.footer-socials a:hover {
+    color: #4ade80;
+    /* neon green */
+    transform: scale(1.25);
+    text-shadow: 0px 0px 10px rgba(74, 222, 128, 0.6);
+}
+
+/* BOTTOM TEXT */
+.footer-bottom p {
+    font-size: 0.95rem;
+    color: #b4f5c8;
+    border-top: 1px solid rgba(74, 222, 128, 0.18);
+    padding-top: 1rem;
+}
+
+.footer-bottom span {
+    color: #4ade80;
+    font-weight: 500;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .footer {
+        padding: 2.2rem 1rem;
+    }
+
+    .footer-logo h2 {
+        font-size: 1.45rem;
+    }
+
+    .footer-socials a {
+        font-size: 1.35rem;
+    }
+}

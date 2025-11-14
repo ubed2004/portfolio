@@ -1,0 +1,204 @@
+/* PROJECTS PAGE STYLING - NEW EMERALD GREEN THEME */
+.projects-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem 1rem;
+    /* New background gradient */
+    background: linear-gradient(135deg, #0a0a0a, #111816, #1a2b27, #0a0a0a);
+    background-size: 300% 300%;
+    animation: gradientShift 10s ease infinite;
+    color: #e4e6eb;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.projects-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+    color: #e5e7eb;
+    text-align: center;
+}
+
+.projects-subtitle {
+    font-size: 1.2rem;
+    color: #9ca3af;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 1200px;
+    z-index: 2;
+}
+
+.project-card {
+    background: #1a2b27;
+    /* New card background */
+    padding: 1.5rem;
+    border-radius: 12px;
+    flex: 1 1 280px;
+    max-width: 350px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #2a3a36;
+    /* New subtle border */
+}
+
+.project-card.highlight {
+    border: 2px solid #34d399;
+    /* New highlight color */
+    box-shadow: 0 0 20px rgba(52, 211, 153, 0.4);
+    /* New highlight shadow */
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.project-content h3 {
+    color: #34d399;
+    /* New highlight color */
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+.project-content p {
+    color: #d1d5db;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.tech-item {
+    background: #059669;
+    /* New tech tag color */
+    color: white;
+    padding: 0.25rem 0.6rem;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.project-links a {
+    margin-right: 1rem;
+    color: #34d399;
+    /* New highlight color */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.project-links a:hover {
+    text-decoration: underline;
+}
+
+.project-actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    z-index: 2;
+}
+
+/* General Button styles (from your .btn class) */
+.btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.btn.add {
+    background: #059669;
+    /* New button color */
+    color: white;
+}
+
+.btn.add:hover {
+    background: #047857;
+    /* New button hover color */
+    transform: scale(1.05);
+}
+
+.btn.remove {
+    border: 2px solid #34d399;
+    /* New highlight color */
+    color: #34d399;
+    /* New highlight color */
+    background: transparent;
+}
+
+.btn.remove:hover {
+    background: #34d399;
+    /* New highlight color */
+    color: black;
+    transform: scale(1.05);
+}
+
+/* --- STYLES FOR Technical Skills --- */
+
+.resume-section {
+    background: #1a2b27;
+    /* Match new card background */
+    padding: 1.5rem 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 2.5rem;
+    z-index: 2;
+    box-sizing: border-box;
+    border: 1px solid #2a3a36;
+    /* Match new card border */
+}
+
+.resume-section .projects-title {
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+    color: #e5e7eb;
+    text-align: left;
+}
+
+.resume-content p {
+    color: #d1d5db;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+.resume-content p strong {
+    color: #34d399;
+    /* New highlight color */
+    font-weight: 600;
+    min-width: 150px;
+    display: inline-block;
+}

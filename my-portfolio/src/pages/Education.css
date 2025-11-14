@@ -1,0 +1,130 @@
+/* ------------------------------
+   EDUCATION PAGE - LIGHT GREEN THEME
+------------------------------ */
+
+.education-section {
+  background: linear-gradient(135deg, #0a120d, #0f1b13, #112418, #0a0f0a);
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  padding: 4rem 1rem;
+  color: #e8ffe8;
+}
+
+.education-container {
+  max-width: 900px;
+  width: 100%;
+  background: rgba(17, 24, 39, 0.45);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+/* TITLE */
+.education-title {
+  font-size: 2.3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #f0fff4;
+}
+
+.education-intro {
+  text-align: center;
+  color: #bbf7d0;
+  margin-bottom: 2.5rem;
+  font-size: 1.05rem;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  padding-left: 2.8rem;
+  border-left: 3px solid #4ade80;
+}
+
+/* TIMELINE ITEM */
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* DOT */
+.timeline-dot {
+  position: absolute;
+  left: -1.05rem;
+  top: 0.4rem;
+  width: 15px;
+  height: 15px;
+  background: #4ade80;
+  border-radius: 50%;
+  border: 3px solid #0a0f0a;
+  box-shadow: 0 0 0 5px rgba(74, 222, 128, 0.25);
+}
+
+/* CARD */
+.timeline-box {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.timeline-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(34, 197, 94, 0.25);
+}
+
+.timeline-box h3 {
+  color: #4ade80;
+  margin-bottom: 0.4rem;
+  font-size: 1.25rem;
+}
+
+/* YEAR */
+.year {
+  color: #86efac;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+/* SCHOOL */
+.school {
+  font-weight: 600;
+  color: #f0fff4;
+  margin-bottom: 0.3rem;
+}
+
+/* GRADE */
+.grade {
+  color: #4ade80;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+/* DESC */
+.desc {
+  color: #d1ffdf;
+  line-height: 1.65;
+  font-size: 0.97rem;
+  margin-top: 0.3rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 2rem;
+  }
+
+  .timeline-dot {
+    left: -0.8rem;
+  }
+}
